@@ -1,0 +1,31 @@
+{
+  "name": "weave-and-wild",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "description": "WEAVE & WILD — premium handcrafted accessories e-commerce demo",
+  "scripts": {
+    "dev": "node scripts/run.mjs dev",
+    "build": "node scripts/run.mjs build",
+    "typecheck": "node scripts/run.mjs typecheck",
+    "preview": "node scripts/run.mjs preview",
+    "lint": "oxlint"
+  },
+  "dependencies": {
+    "@tailwindcss/vite": "^4.3.3",
+    "react": "^19.2.8",
+    "react-dom": "^19.2.8",
+    "react-router-dom": "^7.18.2",
+    "tailwindcss": "^4.3.3"
+  },
+  "devDependencies": {
+    "@types/node": "^24.13.3",
+    "@types/react": "^19.2.17",
+    "@types/react-dom": "^19.2.3",
+    "@vitejs/plugin-react": "^6.0.4",
+    "oxlint": "^1.75.0",
+    "puppeteer-core": "^25.7.0",
+    "typescript": "~6.0.2",
+    "vite": "^8.2.0"
+  }
+}
